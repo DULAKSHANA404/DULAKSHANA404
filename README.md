@@ -24,13 +24,12 @@ Just a human being
 <br>
 &nbsp; ✦ From Sri Lanka  
 <br>
-&nbsp; ✦ Machine Learning, Deep Learning & Agentic AI and opengl 
+&nbsp; ✦ Machine Learning, Deep Learning and computer Graphics 
 <br>
 &nbsp; ✦ Sinhala (native), English  
 <br>
 &nbsp; ✦ Always learning & building  
 <br>
-&nbsp; ✦ Nice to meet you!
 
 </td>
 </tr>
