@@ -43,7 +43,9 @@ Just a human being
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=DULAKSHANA404&theme=dark&hide_border=true)](https://git.io/streak-stats)
 
-<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=DULAKSHANA404&layout=compact&theme=dark&hide_border=true&hide=html,css&cache_seconds=1800"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thusvill&theme=github_dark" alt="Top languages"/>
+
+
 
 ---
 
