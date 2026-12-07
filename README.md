@@ -26,6 +26,7 @@ Just a human being
 <br>
 &nbsp; ✦ Machine Learning, Deep Learning and computer Graphics 
 <br>
+<br>
 &nbsp; ✦ Sinhala (native), English  
 <br>
 &nbsp; ✦ Always learning & building  
