@@ -50,7 +50,7 @@ Just a human being
 ## Specialized Toolkit
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,cpp,tensorflow,fastapi,opencv,html,css,docker,postgres,github,linux,ubuntu,anaconda" />
+    <img src="https://skillicons.dev/icons?i=python,cmake,cpp,tensorflow,fastapi,opencv,html,css,docker,postgres,github,linux,ubuntu,anaconda" />
   </a>
 </p>
 
@@ -63,10 +63,6 @@ Just a human being
 - 📧 Email: domindud6@gmail.com  
 
 <br>
-
-<p align="center">
-  <img src="https://tenor.com/view/hi-gif-15713149880879377075.gif" width="70%">
-</p>
 
 <p align="center">
 Thanks for visiting, bye 👋
