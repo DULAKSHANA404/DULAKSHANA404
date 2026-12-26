@@ -43,7 +43,7 @@ Just a human being
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=DULAKSHANA404&theme=dark&hide_border=true)](https://git.io/streak-stats)
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DULAKSHANA404&theme=tokyonight"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DULAKSHANA404&theme=tokyonight&animation=load"/>
 
 
 
